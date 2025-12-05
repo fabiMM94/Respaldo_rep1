@@ -1,0 +1,14 @@
+@'
+selenium
+requests
+pandas
+sqlalchemy
+pyodbc
+openpyxl
+google-generativeai
+PyMuPDF
+webdriver-manager
+traitlets
+'@ | Out-File -FilePath .\requirements.txt -Encoding utf8
+
+# python -m pip install -r .\requirements.txt

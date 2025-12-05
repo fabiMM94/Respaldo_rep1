@@ -1,0 +1,8 @@
+EmtpWebScrapper.run(db_con, logs, inputs)
+EmtpWebScrapper.get_data_by_answers_and_kw(db_con, logs, inputs)
+	For loop correlatives’ answers
+	For loop key words search
+        EmtpWebScrapper.get_individual_data()
+            EmtpWebScrapper.get_fields_from_individual_letter()
+                EmtpWebScrapper.check_response_required()
+            EmtpWebScrapper.check_confidential()
